@@ -53,7 +53,7 @@ This tool does not call the Notion API directly. Provide an HTTPS endpoint that 
 The following commands use Windows PowerShell and Python 3.12.
 
 ```powershell
-git clone https://github.com/Sodanen-Public/TOOL-NotionR2Sync.git
+git clone https://github.com/VRSoda/TOOL-NotionR2Sync.git
 cd TOOL-NotionR2Sync
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt

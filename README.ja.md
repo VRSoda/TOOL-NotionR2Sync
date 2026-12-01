@@ -53,7 +53,7 @@ Python 3.11以降、FFmpeg、Node.js 22以降、R2バケット、およびその
 以下はWindows PowerShellとPython 3.12を使う場合のコマンドです。
 
 ```powershell
-git clone https://github.com/Sodanen-Public/TOOL-NotionR2Sync.git
+git clone https://github.com/VRSoda/TOOL-NotionR2Sync.git
 cd TOOL-NotionR2Sync
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt

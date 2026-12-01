@@ -53,7 +53,7 @@ Python 3.11 이상, FFmpeg, Node.js 22 이상, R2 버킷, 해당 버킷의 객�
 아래 명령은 Windows PowerShell과 Python 3.12를 사용하는 경우예요.
 
 ```powershell
-git clone https://github.com/Sodanen-Public/TOOL-NotionR2Sync.git
+git clone https://github.com/VRSoda/TOOL-NotionR2Sync.git
 cd TOOL-NotionR2Sync
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
